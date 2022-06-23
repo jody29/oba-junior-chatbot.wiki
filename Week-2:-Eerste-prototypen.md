@@ -1,10 +1,23 @@
 # Week 2: Eerste prototypen
 
 ## Weekly meetup met de coach
-Maandag om 12.00 hadden we een meeting met Joost. Hier hebben we vooral ons eerste onderzoek getoond naar ux voor kinderen en chatbots voor kinderen. Hij vond dat we al goed op weg waren, maar dat het handig zou zijn als we vast een prototype maakte met HTML & CSS. 
+Maandag om 12.00 hadden we een meeting met Joost. Hier hebben we vooral ons eerste onderzoek getoond naar ux voor kinderen en chatbots voor kinderen. Hij vond dat we al goed op weg waren, maar dat het handig zou zijn als we vast een prototype maakte met HTML & CSS.
+
+## Moodboard
+![Moodboard](https://user-images.githubusercontent.com/15678757/172717269-11afe97a-bf20-4f0b-98f5-47a340fc7851.png) 
 
 ## Persona
 ![Schermafbeelding 2022-06-04 om 13 21 29](https://user-images.githubusercontent.com/66092262/171996863-3d9e0955-e670-496f-8d23-ab9598c720f9.png)
+
+## Schetsen
+### Schets 1
+![Schets 1](https://user-images.githubusercontent.com/15678757/172719042-bb6591b7-99f9-4a2a-bec2-78896112fef2.png)
+
+### Schets 2
+![Schets 2](https://user-images.githubusercontent.com/15678757/172719672-1acbbc2a-fd0e-4d35-9ac1-cdf5521ec827.png)
+
+### Schets 3
+![schets 3](https://user-images.githubusercontent.com/15678757/172719935-76f09df1-b17b-4221-b734-600ce7a31d14.png)
 
 ## Wekelijkse meeting OBA
 Woensdag 10.00 hadden we een meeting bij de OBA. Hier hebben wij onze eerste idee getoond. Hier kwam vooral eruit dat de chatbot niet te veel moet zijn, maar juist meer kort en krachtig. Een introductie zoals naam en leeftijd is dus niet nodig. Het moet juist een ondersteuning worden naast de OBA junior website. De gebruiker moet de keuze krijgen of hij/zij de chatbot wilt gaan gebruiken of niet.
