@@ -1,5 +1,6 @@
-## Design rationale
+## Team documenten
 * ### [Design Rationale](https://github.com/jody29/oba-junior-chatbot/wiki/Design-Rationale)
+* ### [Een blije klant]()
 
 ## Productbiografie
 * ### [Week 1: Briefing & vooronderzoek](https://github.com/jody29/oba-junior-chatbot/wiki/Week-1:-Briefing-&-vooronderzoek)
