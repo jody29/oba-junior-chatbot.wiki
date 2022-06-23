@@ -1,3 +1,6 @@
+## Design rationale
+* ### [Design Rationale](https://github.com/jody29/oba-junior-chatbot/wiki/Design-Rationale)
+
 ## Productbiografie
 * ### [Week 1: Briefing & vooronderzoek](https://github.com/jody29/oba-junior-chatbot/wiki/Week-1:-Briefing-&-vooronderzoek)
 * ### [Week 2: Eerste prototype](https://github.com/jody29/oba-junior-chatbot/wiki/Week-2:-Eerste-prototypen)
